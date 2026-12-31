@@ -1,0 +1,38 @@
+{
+  "chapters": 3,
+  "stagesPerChapter": 8,
+  "wavesPerStage": 5,
+  "gateHp": 20,
+  "choiceMin": 4,
+  "choiceMax": 6,
+  "longWaveEnemyCount": 12,
+  "baseWaves": [
+    { "wave": 1, "normal": 6, "runner": 0, "shield": 0, "boss": 0, "rest": 3 },
+    { "wave": 2, "normal": 6, "runner": 2, "shield": 0, "boss": 0, "rest": 3 },
+    { "wave": 3, "normal": 8, "runner": 2, "shield": 1, "boss": 0, "rest": 3 },
+    { "wave": 4, "normal": 8, "runner": 3, "shield": 1, "boss": 0, "rest": 3 },
+    { "wave": 5, "normal": 10, "runner": 3, "shield": 2, "boss": 0, "rest": 3 }
+  ],
+  "scale": {
+    "normal": "base + stageInChapter - 1 + (chapter - 1) * 2",
+    "runner": "base + floor((stageInChapter - 1) / 2)",
+    "shield": "base + floor((stageInChapter - 1) / 3)",
+    "bossStage": 8,
+    "bossWave": 5,
+    "bossNormalReduce": 4,
+    "bossNormalMin": 4
+  },
+  "paper": {
+    "firstClearBase": 20,
+    "firstClearPerStage": 2,
+    "repeatClear": 8,
+    "fail": 4
+  },
+  "stamina": {
+    "max": 10,
+    "cost": 1,
+    "recoverSec": 600,
+    "adGain": 3,
+    "adDailyLimit": 3
+  }
+}

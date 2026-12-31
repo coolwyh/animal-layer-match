@@ -1,0 +1,32 @@
+{
+  "paperCosts": [30, 50, 80, 120],
+  "trees": [
+    {
+      "beastId": "beast_guard",
+      "nodes": [
+        { "node": 1, "attackMul": 1.1 },
+        { "node": 2, "slowMul": 0.9 },
+        { "node": 3, "attackMul": 1.1 },
+        { "node": 4, "startLevel": 2 }
+      ]
+    },
+    {
+      "beastId": "beast_shooter",
+      "nodes": [
+        { "node": 1, "attackMul": 1.1 },
+        { "node": 2, "rangeAdd": 40 },
+        { "node": 3, "attackMul": 1.1 },
+        { "node": 4, "startLevel": 2 }
+      ]
+    },
+    {
+      "beastId": "beast_mage",
+      "nodes": [
+        { "node": 1, "attackMul": 1.1 },
+        { "node": 2, "splashAdd": 15 },
+        { "node": 3, "attackMul": 1.1 },
+        { "node": 4, "startLevel": 2 }
+      ]
+    }
+  ]
+}

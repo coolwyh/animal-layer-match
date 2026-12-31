@@ -46,6 +46,10 @@ node scripts/run-core-tests.mjs
 | 音频 | `managers/AudioManager.ts` | BGM/SFX 分控 + 连击 pitch |
 | 广告/社交 | `managers/AdManager.ts` `SocialManager.ts` | 占位可联调 |
 
+## 另一款待做的游戏
+
+《镇妖关》是单独的微信小游戏交付文档，目录在 [projects/zhenyaoguan](projects/zhenyaoguan/README.md)。它和本页的《动物层层消》不是同一个工程。
+
 ## 版本
 
 `v1.0.0`

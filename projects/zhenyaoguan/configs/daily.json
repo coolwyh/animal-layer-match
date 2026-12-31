@@ -1,0 +1,8 @@
+{
+  "rotateByLocalDate": true,
+  "modifiers": [
+    { "id": "daily_swift", "name": "妖潮加速", "enemySpeedMul": 1.15 },
+    { "id": "daily_far", "name": "远望", "shooterRangeAdd": 60 },
+    { "id": "daily_thick", "name": "关隘加固", "gateHpAdd": 6, "enemyHpMul": 1.1 }
+  ]
+}

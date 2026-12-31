@@ -1,0 +1,10 @@
+{
+  "chapterHpMul": [1, 1.35, 1.75],
+  "spawnInterval": 0.6,
+  "enemies": [
+    { "id": "enemy_normal", "name": "普通小妖", "hp": 30, "speed": 70, "gateDamage": 1 },
+    { "id": "enemy_runner", "name": "疾行妖", "hp": 18, "speed": 120, "gateDamage": 1 },
+    { "id": "enemy_shield", "name": "盾妖", "hp": 55, "speed": 55, "gateDamage": 2, "frontDamageMul": 0.5 },
+    { "id": "enemy_boss", "name": "关隘妖首", "hp": 420, "speed": 40, "gateDamage": 5, "summonEvery": 8, "summonCount": 2, "immuneStun": true }
+  ]
+}
