@@ -1,0 +1,47 @@
+{
+  "maxLevel": 3,
+  "sameBeastLimit": 2,
+  "slotCount": 6,
+  "killToLevel2": 8,
+  "killToLevel3": 12,
+  "beasts": [
+    {
+      "id": "beast_guard",
+      "name": "镇门兽",
+      "role": "melee",
+      "target": "nearest_to_gate",
+      "levels": [
+        { "level": 1, "attack": 8, "interval": 0.8, "range": 140, "slowMul": 0.7, "slowSec": 1.2 },
+        { "level": 2, "attack": 12, "interval": 0.75, "range": 140, "slowMul": 0.6, "slowSec": 1.2 },
+        { "level": 3, "attack": 16, "interval": 0.7, "range": 140, "slowMul": 0.6, "slowSec": 1.2, "stunSec": 0.6, "stunCooldown": 4 }
+      ]
+    },
+    {
+      "id": "beast_shooter",
+      "name": "远射兽",
+      "role": "ranged",
+      "target": "lowest_hp_ratio",
+      "levels": [
+        { "level": 1, "attack": 12, "interval": 0.7, "range": 420 },
+        { "level": 2, "attack": 18, "interval": 0.65, "range": 460 },
+        { "level": 3, "attack": 22, "interval": 0.6, "range": 460, "pierceCount": 2, "pierceMul": 0.6 }
+      ]
+    },
+    {
+      "id": "beast_mage",
+      "name": "法术兽",
+      "role": "mage",
+      "target": "most_neighbors",
+      "levels": [
+        { "level": 1, "attack": 7, "interval": 1.1, "range": 320, "splashRadius": 90 },
+        { "level": 2, "attack": 11, "interval": 1.0, "range": 320, "splashRadius": 110 },
+        { "level": 3, "attack": 14, "interval": 0.95, "range": 320, "splashRadius": 110, "dotDamage": 4, "dotInterval": 0.5, "dotSec": 2 }
+      ]
+    }
+  ],
+  "charms": [
+    { "id": "charm_heal", "name": "修复关隘", "heal": 4 },
+    { "id": "charm_slow", "name": "缓行", "speedMul": 0.55, "duration": 8 },
+    { "id": "charm_haste", "name": "急攻", "intervalMul": 0.75, "duration": 8 }
+  ]
+}
